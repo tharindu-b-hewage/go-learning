@@ -1,0 +1,57 @@
+?   	github.com/tharindu-b-hewage/programtasks/cmd/tasks	[no test files]
+goos: darwin
+goarch: arm64
+pkg: github.com/tharindu-b-hewage/programtasks/internal/utils
+cpu: Apple M3 Pro
+BenchmarkIsPalindrome-12    	23973896	        53.32 ns/op	       0 B/op	       0 allocs/op
+BenchmarkIsPalindrome-12    	23949864	        50.68 ns/op	       0 B/op	       0 allocs/op
+BenchmarkIsPalindrome-12    	24237180	        50.03 ns/op	       0 B/op	       0 allocs/op
+BenchmarkIsPalindrome-12    	23397950	        50.36 ns/op	       0 B/op	       0 allocs/op
+BenchmarkIsPalindrome-12    	21343640	        50.10 ns/op	       0 B/op	       0 allocs/op
+BenchmarkIsPalindrome-12    	24160039	        49.89 ns/op	       0 B/op	       0 allocs/op
+BenchmarkIsPalindrome-12    	24027511	        49.86 ns/op	       0 B/op	       0 allocs/op
+BenchmarkIsPalindrome-12    	24238609	        50.49 ns/op	       0 B/op	       0 allocs/op
+BenchmarkIsPalindrome-12    	24213908	        49.92 ns/op	       0 B/op	       0 allocs/op
+BenchmarkIsPalindrome-12    	24182516	        49.87 ns/op	       0 B/op	       0 allocs/op
+BenchmarkIsPalindrome-12    	24175838	        51.09 ns/op	       0 B/op	       0 allocs/op
+BenchmarkIsPalindrome-12    	24188732	        49.81 ns/op	       0 B/op	       0 allocs/op
+BenchmarkIsPalindrome-12    	23597427	        50.24 ns/op	       0 B/op	       0 allocs/op
+BenchmarkIsPalindrome-12    	24061737	        50.08 ns/op	       0 B/op	       0 allocs/op
+BenchmarkIsPalindrome-12    	24229554	        49.78 ns/op	       0 B/op	       0 allocs/op
+BenchmarkIsPalindrome-12    	24262192	        49.91 ns/op	       0 B/op	       0 allocs/op
+BenchmarkIsPalindrome-12    	24231858	        50.23 ns/op	       0 B/op	       0 allocs/op
+BenchmarkIsPalindrome-12    	23919609	        51.26 ns/op	       0 B/op	       0 allocs/op
+BenchmarkIsPalindrome-12    	23970775	        49.81 ns/op	       0 B/op	       0 allocs/op
+BenchmarkIsPalindrome-12    	24294223	        49.69 ns/op	       0 B/op	       0 allocs/op
+BenchmarkIsPalindrome-12    	24163424	        49.97 ns/op	       0 B/op	       0 allocs/op
+BenchmarkIsPalindrome-12    	23961342	        49.97 ns/op	       0 B/op	       0 allocs/op
+BenchmarkIsPalindrome-12    	24004359	        49.94 ns/op	       0 B/op	       0 allocs/op
+BenchmarkIsPalindrome-12    	24154791	        49.64 ns/op	       0 B/op	       0 allocs/op
+BenchmarkIsPalindrome-12    	24141205	        50.48 ns/op	       0 B/op	       0 allocs/op
+BenchmarkIsPalindrome-12    	24210163	        49.81 ns/op	       0 B/op	       0 allocs/op
+BenchmarkIsPalindrome-12    	24218205	        49.70 ns/op	       0 B/op	       0 allocs/op
+BenchmarkIsPalindrome-12    	24112302	        50.27 ns/op	       0 B/op	       0 allocs/op
+BenchmarkIsPalindrome-12    	23680178	        49.97 ns/op	       0 B/op	       0 allocs/op
+BenchmarkIsPalindrome-12    	24128544	        49.72 ns/op	       0 B/op	       0 allocs/op
+BenchmarkIsPalindrome-12    	24129352	        49.63 ns/op	       0 B/op	       0 allocs/op
+BenchmarkIsPalindrome-12    	23685223	        50.39 ns/op	       0 B/op	       0 allocs/op
+BenchmarkIsPalindrome-12    	24177198	        49.60 ns/op	       0 B/op	       0 allocs/op
+BenchmarkIsPalindrome-12    	24257901	        49.68 ns/op	       0 B/op	       0 allocs/op
+BenchmarkIsPalindrome-12    	24285926	        49.67 ns/op	       0 B/op	       0 allocs/op
+BenchmarkIsPalindrome-12    	24153272	        49.65 ns/op	       0 B/op	       0 allocs/op
+BenchmarkIsPalindrome-12    	24213990	        49.67 ns/op	       0 B/op	       0 allocs/op
+BenchmarkIsPalindrome-12    	24015628	        49.70 ns/op	       0 B/op	       0 allocs/op
+BenchmarkIsPalindrome-12    	24193609	        49.74 ns/op	       0 B/op	       0 allocs/op
+BenchmarkIsPalindrome-12    	24306688	        49.63 ns/op	       0 B/op	       0 allocs/op
+BenchmarkIsPalindrome-12    	23907954	        49.59 ns/op	       0 B/op	       0 allocs/op
+BenchmarkIsPalindrome-12    	24201883	        49.68 ns/op	       0 B/op	       0 allocs/op
+BenchmarkIsPalindrome-12    	24284349	        49.72 ns/op	       0 B/op	       0 allocs/op
+BenchmarkIsPalindrome-12    	24274707	        49.61 ns/op	       0 B/op	       0 allocs/op
+BenchmarkIsPalindrome-12    	24176386	        49.65 ns/op	       0 B/op	       0 allocs/op
+BenchmarkIsPalindrome-12    	23812653	        49.64 ns/op	       0 B/op	       0 allocs/op
+BenchmarkIsPalindrome-12    	24198873	        49.71 ns/op	       0 B/op	       0 allocs/op
+BenchmarkIsPalindrome-12    	24245097	        49.63 ns/op	       0 B/op	       0 allocs/op
+BenchmarkIsPalindrome-12    	24140598	        49.63 ns/op	       0 B/op	       0 allocs/op
+BenchmarkIsPalindrome-12    	24283591	        49.59 ns/op	       0 B/op	       0 allocs/op
+PASS
+ok  	github.com/tharindu-b-hewage/programtasks/internal/utils	63.939s
